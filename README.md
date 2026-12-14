@@ -3,6 +3,15 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1466,100:5B4BE0&height=170&section=header&text=Téo%20Kaba&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=TK%20DÉVELOPPEMENT&descAlignY=58&descSize=18" alt="Téo Kaba, TK DÉVELOPPEMENT" />
 </p>
 
+<p align="center">
+  <a href="https://tkdeveloppement.fr">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/tkdeveloppement-sombre.png" />
+      <img src="assets/tkdeveloppement-clair.png" width="160" alt="Logo TK DÉVELOPPEMENT" />
+    </picture>
+  </a>
+</p>
+
 <h2 align="center">💻 Développeur web et mobile indépendant</h2>
 <p align="center"><b>Sites internet et applications mobiles, pensés pour vous.</b></p>
 <p align="center">
@@ -31,8 +40,6 @@ Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain :
 ### 🧩 Frameworks et CMS
 <p>
   <img src="https://skillicons.dev/icons?i=react,symfony,wordpress" alt="React, Symfony, WordPress" />
-  <br />
-  <img src="https://img.shields.io/badge/Ajax-5B4BE0?style=for-the-badge" alt="Ajax" />
 </p>
 
 ### 📱 Mobile
@@ -43,8 +50,6 @@ Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain :
 ### ⚙️ Back-end et bases de données
 <p>
   <img src="https://skillicons.dev/icons?i=php,c,mysql,postgres,mongodb" alt="PHP, C, MySQL, PostgreSQL, MongoDB" />
-  <br />
-  <img src="https://img.shields.io/badge/SQL-5B4BE0?style=for-the-badge" alt="SQL" />
 </p>
 
 ### 🛠️ DevOps et outils
@@ -100,7 +105,8 @@ Outils qui font gagner du temps au quotidien : traitement automatique des **note
 
 ### <img src="assets/materialcheck.png" width="32" align="top" alt="" /> MaterialCheck
 **Cofondateur.** Application web de **gestion de parc matériel et d'inventaires** destinée aux **services d'incendie et de secours**.
-Objectifs : fiabilité, traçabilité, gain de temps opérationnel.
+Objectifs : fiabilité, traçabilité, gain de temps opérationnel.<br />
+👉 [materialcheck.fr](https://materialcheck.fr)
 
 ---
 
