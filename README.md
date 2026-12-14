@@ -7,7 +7,7 @@
   <a href="https://tkdeveloppement.fr">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/tkdeveloppement-sombre.png" />
-      <img src="assets/tkdeveloppement-clair.png" width="160" alt="Logo TK DÉVELOPPEMENT" />
+      <img src="assets/tkdeveloppement.png" width="160" alt="Logo TK DÉVELOPPEMENT" />
     </picture>
   </a>
 </p>
