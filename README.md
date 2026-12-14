@@ -69,18 +69,18 @@ Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain :
 
 ## 🔧 Projets
 
-### 🛒 Panacoche
+### <img src="assets/panacoche.png" width="32" align="top" alt="" /> Panacoche
 Application mobile de **liste de courses partagée** pour tout le foyer, développée en **Flutter** et disponible sur Google Play.
 👉 [panacoche.fr](https://panacoche.fr)
 
-### 🎓 tkformation.fr
+### <img src="assets/tkformation.png" width="32" align="top" alt="" /> tkformation.fr
 Site vitrine de **TK FORMATION**, mon activité de formation aux gestes de secours en entreprise.
 
 ### 📝 Émargine
 CRM pour organismes de formation : suivi des sessions, émargement, documents. En cours de développement.
 
-### 🚒 MaterialCheck
-Application web de **gestion de parc matériel et d'inventaires** destinée aux **services d'incendie et de secours**.
+### <img src="assets/materialcheck.png" width="32" align="top" alt="" /> MaterialCheck
+**Cofondateur.** Application web de **gestion de parc matériel et d'inventaires** destinée aux **services d'incendie et de secours**.
 Objectifs : fiabilité, traçabilité, gain de temps opérationnel.
 
 ---
