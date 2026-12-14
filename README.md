@@ -5,13 +5,18 @@
 
 <h2 align="center">💻 Développeur web et mobile indépendant</h2>
 <p align="center"><b>Sites internet et applications mobiles, pensés pour vous.</b></p>
+<p align="center">
+  <a href="https://tkdeveloppement.fr"><img src="https://img.shields.io/badge/tkdeveloppement.fr-5B4BE0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site TK DÉVELOPPEMENT : tkdeveloppement.fr" /></a>
+  <a href="mailto:contact@tkdeveloppement.fr"><img src="https://img.shields.io/badge/contact@tkdeveloppement.fr-1E1466?style=for-the-badge" alt="Écrire à contact@tkdeveloppement.fr" /></a>
+</p>
 
 ## 🚀 À propos de moi
 
-Je suis développeur web et mobile indépendant sous le nom **TK DÉVELOPPEMENT**, basé à Melun (77).
+Je suis développeur web et mobile indépendant sous le nom **[TK DÉVELOPPEMENT](https://tkdeveloppement.fr)**, basé à Melun (77).
 Je conçois des **sites internet** et des **applications mobiles** fiables et modernes, pour les entreprises comme pour les particuliers.
 
 J'interviens de bout en bout : **maquette et UI/UX**, **front-end**, **back-end**, **mobile** et **mise en production** (Docker, Nginx, serveurs Linux).
+Je crée aussi des **outils sur mesure** et j'**automatise les tâches répétitives** (Excel et VBA, Google Workspace et Apps Script).
 Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain : fiabilité, rapidité, efficacité.
 
 ---
@@ -47,6 +52,16 @@ Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain :
   <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,linux,windows,apple,visualstudio,vscode,figma" alt="Git, GitHub, Docker, Nginx, Linux, Windows, macOS, Visual Studio, VS Code, Figma" />
 </p>
 
+### 📊 Bureautique et automatisation
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge" alt="Microsoft Office" />
+  <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge" alt="VBA" />
+  <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Google_Sites-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Sites" />
+  <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+</p>
+
 ### 📋 Gestion de projet agile
 <p>
   <img src="https://img.shields.io/badge/Scrum-5B4BE0?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum" />
@@ -70,14 +85,18 @@ Sapeur-pompier par ailleurs, j'apporte à mes projets les exigences du terrain :
 ## 🔧 Projets
 
 ### <img src="assets/panacoche.png" width="32" align="top" alt="" /> Panacoche
-Application mobile de **liste de courses partagée** pour tout le foyer, développée en **Flutter** et disponible sur Google Play.
+Application mobile de **liste de courses partagée** pour tout le foyer, développée en **Flutter** et disponible sur Google Play.<br />
 👉 [panacoche.fr](https://panacoche.fr)
 
 ### <img src="assets/tkformation.png" width="32" align="top" alt="" /> tkformation.fr
-Site vitrine de **TK FORMATION**, mon activité de formation aux gestes de secours en entreprise.
+Site vitrine de **TK FORMATION**, mon activité de formation aux gestes de secours en entreprise.<br />
+👉 [tkformation.fr](https://tkformation.fr)
 
 ### 📝 Émargine
 CRM pour organismes de formation : suivi des sessions, émargement, documents. En cours de développement.
+
+### ⚙️ Automatisation et outils sur mesure
+Outils qui font gagner du temps au quotidien : traitement automatique des **notes de frais**, tableaux et formulaires reliés, scripts **VBA** et **Apps Script**, petits sites **Google Sites**.
 
 ### <img src="assets/materialcheck.png" width="32" align="top" alt="" /> MaterialCheck
 **Cofondateur.** Application web de **gestion de parc matériel et d'inventaires** destinée aux **services d'incendie et de secours**.
@@ -87,10 +106,8 @@ Objectifs : fiabilité, traçabilité, gain de temps opérationnel.
 
 ## ✉️ Contact
 
-📧 **Email** : [contact@tkdeveloppement.fr](mailto:contact@tkdeveloppement.fr)
-<!-- À décommenter quand le site sera en ligne :
+📧 **Email** : [contact@tkdeveloppement.fr](mailto:contact@tkdeveloppement.fr)<br />
 🌐 **Site** : [tkdeveloppement.fr](https://tkdeveloppement.fr)
--->
 
 > *« La meilleure façon de prédire l'avenir, c'est de le créer. »*
 > Peter Drucker
