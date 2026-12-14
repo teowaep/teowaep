@@ -3,15 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1466,100:5B4BE0&height=170&section=header&text=Téo%20Kaba&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=TK%20DÉVELOPPEMENT&descAlignY=58&descSize=18" alt="Téo Kaba, TK DÉVELOPPEMENT" />
 </p>
 
-<p align="center">
-  <a href="https://tkdeveloppement.fr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/tkdeveloppement-sombre.png" />
-      <img src="assets/tkdeveloppement.png" width="160" alt="Logo TK DÉVELOPPEMENT" />
-    </picture>
-  </a>
-</p>
-
 <h2 align="center">💻 Développeur web et mobile indépendant</h2>
 <p align="center"><b>Sites internet et applications mobiles, pensés pour vous.</b></p>
 <p align="center">
